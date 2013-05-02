@@ -1,4 +1,3 @@
-
 #Introduction#
 
 Really late binding is describing calling a member when you only know the name at runtime(i.e. a string of the member name).
@@ -169,18 +168,20 @@ Example:
 ### `IEnumerable<string> GetMemberNames(object target, bool dynamicOnly = false)` ###
 Get's member names of `IDynamicMetaObjectProviders` that provide that information & uses reflection to pool public members unless you pass true into `dynamicOnly`.
 
-= Advanced =
+# Advanced #
 
 ##Named/Optional Arguments##
 
 There is a syntax for adding named argument information to the call. You wrap your arguments in an `new InvokeArg(string name, value)` it also has a delegate to clean up the syntax when hard coding
- ```
+
+```
          var arg = InvokeArg.Create;
 
          var tOut = Impromptu.InvokeMember(tTarget, "MyMethod", arg("two", tValue2), arg("one", tValue1));
 ```
 
 *or* `using ImpromptuInterface.InvokeExt`
+
 ```
          var tOut = Impromptu.InvokeMember(tTarget,"MyMethod", tValue2.WithArgumentName("two"), tValue1.WithArgumentName("one"));
 ```
@@ -189,25 +190,27 @@ There is a syntax for adding named argument information to the call. You wrap yo
 
 There is a syntax for adding generic argument type parameters when you need to specify them rather than letting them be inferred by wrapping you member name in an `new InvokeMemberName(string name, params Type[] genericArgs)`.
 
- ```
+```
          var name = InvokeMemberName.Create;
 
          var tOut = Impromptu.InvokeMember(tTarget, name("MyMethod", new[]{typeof(bool)}), tValue);
 ```
 
 *or* `using ImpromptuInterface.InvokeExt`
+
 ```
          var tOut = Impromptu.InvokeMember(tTarget,"MyMethod".WithGenericArgs(typeof(bool)), tValue);
 ```
 
 ## Static Methods/Properties ##
 
- ```
+```
          var staticContext = InvokeContext.CreateStatic ;
 
          var tOut = Impromptu.InvokeMember(staticContext(typeof(MyClass)), "MyMethod", tValue);
 ```
 *or* `using ImpromptuInterface.InvokeExt`
+
 ```
          var tOut = Impromptu.InvokeMember(typeof(MyClass).WithStaticContext(),"MyMethod", tValue);
 ```
