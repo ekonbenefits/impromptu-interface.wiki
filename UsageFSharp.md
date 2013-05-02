@@ -1,4 +1,3 @@
-
 ##Introduction##
 The following are extensions added to F# by using the `ImpromptuInteface.FSharp` module available on [nuget](http://nuget.org/List/Packages/ImpromptuInterface.FSharp)
 
@@ -53,6 +52,6 @@ expando?Two //returns 2
 
 
 ##Sample Code##
-FSharp version of dynamic MVVM Calculator [http://code.google.com/p/impromptu-interface/source/browse/DynamicCalc/DynamicFalc/CalcViewModel.fs?repo=sample sample]
+FSharp version of dynamic MVVM Calculator [sample](http://code.google.com/p/impromptu-interface/source/browse/DynamicCalc/DynamicFalc/CalcViewModel.fs?repo=sample)
 
-[http://code.google.com/p/impromptu-interface/source/browse/UnitTestImpromptuInterface.FSharp/Basic.fs Unit Tests] for the dynamic extensions
+[Unit Tests](https://github.com/ekonbenefits/impromptu-interface/blob/master/Tests/UnitTestImpromptuInterface.FSharp/Basic.fs) for the dynamic extensions
