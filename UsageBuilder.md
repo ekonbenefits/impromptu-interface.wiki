@@ -1,4 +1,3 @@
-
 # Introduction #
 
 If you are familiar with the [Clay](http://clay.codeplex.com/) Project they have a `ClayFactory` that uses a really cool inline syntax to initialize a prototype clay object.
@@ -86,7 +85,7 @@ The builder can actually setup multiple kinds of builders based on name.
 
 ```
 
-      dynamic New # Builder.New().Setup(
+      dynamic New = Builder.New().Setup(
                                     Expando: new Activate<ExpandoObject>(),
                                     Clay: new Activate<Clay>( () => new object[]{
                                                      new InterfaceProxyBehavior(),
@@ -94,7 +93,7 @@ The builder can actually setup multiple kinds of builders based on name.
                                                      new ArrayPropAssignmentBehavior(),
                                                      new NilResultBehavior()});
 
-     var expandoPerson# New.Expando(
+     var expandoPerson = New.Expando(
           FirstName: "George",
           LastName: "Washington"
       );       
