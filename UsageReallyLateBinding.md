@@ -279,11 +279,13 @@ public IEnumerable<dynamic> GetAllMethod(string methodName, object arg){
 
 **Potential Performance**
 Numbers are  performance relative to Reflection:
-|| Invocation Kind || **Invocation** || **!CacheableInvocation** ||
-|| Get ||  4x  || 13x ||
-|| Set  || 3x  || 15x ||
-|| Constructor `*`  || 5x || 11x ||
-|| !InvokeMember || 2x || 6x ||
-|| !InvokeAction || 4x || 19x ||
+
+| Invocation Kind | **Invocation** | **CacheableInvocation** |
+|--- | --- | ---|
+| Get |  4x  | 13x |
+| Set  | 3x  | 15x |
+| Constructor `*`  | 5x | 11x |
+| InvokeMember | 2x | 6x |
+| InvokeAction | 4x | 19x |
 
 `*` Note that this refers to a constructor with arguments, if there are no arguments reflection is faster. However, impromptu is still faster for constructors that actually have arguments but are optional and then invoked without any.
