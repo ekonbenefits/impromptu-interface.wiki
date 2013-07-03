@@ -60,6 +60,7 @@
   * _Core_: !PropertyNotifyChanged more efficient 
   * _Core_: !ImpromptuFactory can now create via method call with constructor args.
   * _MVVM_: new experimental window factory
+
 # Core 5.1.1 / MVVM 3.1.1#
   * _Core_: Fixed bug that wouldn't allow context parameter for really late binding to be just a plain Type object
   * _Core_: Improved proxy generation to include attributes used by  dynamic invocation to resolve overloads
