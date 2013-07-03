@@ -3,6 +3,7 @@
   * _Core_:  Better proxy handling of generics
   * _Core_:  Extension Method to Instance Method Proxy
   * _Core_:  `UseNamedArgument` can be applied at interface level -Thanks @fearthecowboy!
+
 # Core 6.0.6 / MVVM 4.0.6-beta / FSharp 1.2.6 #
   * _Core_:  Strong Named (but not secret in Repository)
   * _Core_: Recursive Interfaces when using `ActLIke`
@@ -21,10 +22,13 @@
 # Core 5.6.7 # 
   * Simplified Dynamic `ActLike` Syntax
   * Fixed bug involving subsequent named argument invoke calls forgeting argument names
+
 # Core 5.6.6 # 
   * Improved Com interop
+
 # Core 5.6.4 # 
   * Fixed recursive bug with type coercion of !ImpromptuDictionary & !ImpromptuGet
+
 # FSharp 1.1.0 #
   * `>?>` operator for dynamically calling implicit operator
   * `>>?>>` operator for dynamically calling explicit operator
