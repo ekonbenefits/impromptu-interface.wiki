@@ -48,7 +48,7 @@
   * Mono runtime & compiler fixes for currying.
 
 # Core 5.5.6 / MVVM 3.5.6#
-  * _Core_: [UsageCurry Function & Method Currying/Partial Apply] with Impromptu.Curry
+  * _Core_: [Function & Method Currying/Partial Apply](UsageCurry) with Impromptu.Curry
   * _Core_: Impromptu.Invoke(!CallSite,...) is now Impromptu.!InvokeCallSite(!CallSite,..) old name marked as obsolete.
   * _Core_: Impromptu.Invoke(target,...) allows for dynamic invocation of delegates and dynamic objects.
   * _Core_: `InvokeGetChained`, `InvokeSetChained` - Allows calling via property chain.
@@ -64,7 +64,7 @@
 # Core 5.1.1 / MVVM 3.1.1#
   * _Core_: Fixed bug that wouldn't allow context parameter for really late binding to be just a plain Type object
   * _Core_: Improved proxy generation to include attributes used by  dynamic invocation to resolve overloads
-  * _MVVM_: Added a Property-!ToString proxy object
+  * _MVVM_: Added a Property-`ToString` proxy object
 
 # Core 5.0.4 / MVVM 3.0.4#
   * _Core_: Fixed invocation issue with delegates that have out parameters in `ImpromptuDictionary`
@@ -83,25 +83,25 @@
   * _MVVM_: Added `ViewModel` Event Binding Syntax
   * _MVVM_: Added `ViewModel` specific `PropertyChange` subscription Syntax
   * _MVVM_: `ImpromptuBindingList` supports `DataGrid` `AutoColumns`
-  * _All_: Added Public [http://www.symbolsource.org/Public/Home/VisualStudio symbol/source server debugging support]
+  * _All_: Added Public [symbol/source server debugging support](http://www.symbolsource.org/Public/Home/VisualStudio)
 
 # Core 4.0.7 / MVVM 2.0.7#
   * _Core_: `ActLike` Proxies and most dynamic classes now serializable.
   * _Core_: Added `ImpromptuForwarder` base class
   * _Core_: Added `ImpromptuRecorder` dynamic class
-  * _Core_: Added  [UsageReallyLateBinding#dynamic_InvokeConvert(object_target,_Type_type,_bool_explict_#fa Impromptu.InvokeConvert] static method
-  * _Core_: Added [UsageReallyLateBinding#dynamic_InvokeConstuctor(Type_type%2C_params_object%5B%5D_args) Impromptu.InvokeConstuctor] static method
-  * _Core_: Added [UsageReallyLateBinding#dynamic_InvokeGetIndex(object_target%2C_params_object%5B%5D_indexes) Impromptu.Get\SetIndex] static method
-  * _Core_: Suports [UsageReallyLateBinding#Advanced Syntax] for really late binding static methods (`InvokeStaticContext`), generic parameters(`InvokeMemberName`), and permissions context (`InvokeContext`),.
+  * _Core_: Added  `Impromptu.InvokeConvert` static method
+  * _Core_: Added  `Impromptu.InvokeConstuctor` static method
+  * _Core_: Added `Impromptu.Get\SetIndex` static method
+  * _Core_: Suports Syntax for really late binding static methods (`InvokeStaticContext`), generic parameters(`InvokeMemberName`), and permissions context (`InvokeContext`),.
   * _Core_: Deprecated Call... static methods use `InvokeContext` syntax instead
   * _Core_: Fixed bug with proxying arrays
-  * _mvvm_: Can put compile time [UsageMVVM#Option_B:_Static_Contract contract] on dynamic properties (gain intellisense) with `ImpromptuViewModel`
+  * _mvvm_: Can put compile time [contract](UsageMVVM) on dynamic properties (gain intellisense) with `ImpromptuViewModel`
   * _mvvm_: Dependancies property on `ImpromptuViewModel` that allows linking properties on dependent properties. 
   * _mvvm_: `ImpromptuToString<TTarget>` proxy class allows replacing of `ToString` method so that you can bind model objects to view items.
 
 # Core 3.1 / MVVM 1.09 #
-  * _Core:_ Added prototype object initialization syntax based on [http://weblogs.asp.net/bleroy/archive/2010/08/18/clay-malleable-c-dynamic-objects-part-2.aspx Clay]. `dynamic New # Impromptu.Builder();` 99% Compatible with Clay initialization syntax but resulting prototype object is `ImpromptuDictionary` which is *100x faster* than Clay.
-  * _Core:_ `dynamic New # Impromptu.Builder<T>();` gives basic initialization syntax to work on any object, including `ExpandoObject` which is less compatible with Clay syntax but *500x faster* than Clay, or even clay objects themselves which can be [http://code.google.com/p/impromptu-interface/source/browse/UnitTestImpromptuInterface/ClayTest.cs#70 100% compatible] 
+  * _Core:_ Added prototype object initialization syntax based on [Clay](http://weblogs.asp.net/bleroy/archive/2010/08/18/clay-malleable-c-dynamic-objects-part-2.aspx). `dynamic New # Impromptu.Builder();` 99% Compatible with Clay initialization syntax but resulting prototype object is `ImpromptuDictionary` which is *100x faster* than Clay.
+  * _Core:_ `dynamic New # Impromptu.Builder<T>();` gives basic initialization syntax to work on any object, including `ExpandoObject` which is less compatible with Clay syntax but *500x faster* than Clay, or even clay objects themselves which can be 100% compatible 
   * _Core:_ Better Support for Xaml Binding for `ImpromptuDictionary`
   * _Core:_ Added `InvokeArg` syntax for extreme late binding support with named arguments.
   * _Core:_ Added `[UseNamedArgument]` attribute that can be used on Methods or Method Arguments on an Interface to tell the proxy use the argument name in the binding.
