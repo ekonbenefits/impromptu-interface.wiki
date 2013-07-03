@@ -46,6 +46,7 @@
 # Core 5.5.8 #
   * Small curry bugs with currying instance and static methods.
   * Mono runtime & compiler fixes for currying.
+
 # Core 5.5.6 / MVVM 3.5.6#
   * _Core_: [UsageCurry Function & Method Currying/Partial Apply] with Impromptu.Curry
   * _Core_: Impromptu.Invoke(!CallSite,...) is now Impromptu.!InvokeCallSite(!CallSite,..) old name marked as obsolete.
@@ -63,12 +64,14 @@
   * _Core_: Fixed bug that wouldn't allow context parameter for really late binding to be just a plain Type object
   * _Core_: Improved proxy generation to include attributes used by  dynamic invocation to resolve overloads
   * _MVVM_: Added a Property-!ToString proxy object
+
 # Core 5.0.4 / MVVM 3.0.4#
   * _Core_: Fixed invocation issue with delegates that have out parameters in `ImpromptuDictionary`
   * _Core_: Fixed Issue with `InvokeConstructor` on Mono
   * _Core_: Improved Invoke methods performance by a factor of 2.
   * _Core_: Added a convenience factory method for `CacheableInvocation` the uses `CallInfo`
   * _Core_: Added equals/hashcode methods to `CacheableInvocation`
+
 # Core 5.0.3 / MVVM 3.0.3#
   * _Core_: Added missing event support for `ActLike`
   * _Core_: Added `Impromptu.InvokeIsEvent`, `Impromptu.InvokeAddAssign` and `InvokeSubtractAssign`
@@ -80,6 +83,7 @@
   * _MVVM_: Added `ViewModel` specific `PropertyChange` subscription Syntax
   * _MVVM_: `ImpromptuBindingList` supports `DataGrid` `AutoColumns`
   * _All_: Added Public [http://www.symbolsource.org/Public/Home/VisualStudio symbol/source server debugging support]
+
 # Core 4.0.7 / MVVM 2.0.7#
   * _Core_: `ActLike` Proxies and most dynamic classes now serializable.
   * _Core_: Added `ImpromptuForwarder` base class
