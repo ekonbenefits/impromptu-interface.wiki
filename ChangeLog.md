@@ -51,14 +51,14 @@
   * _Core_: [UsageCurry Function & Method Currying/Partial Apply] with Impromptu.Curry
   * _Core_: Impromptu.Invoke(!CallSite,...) is now Impromptu.!InvokeCallSite(!CallSite,..) old name marked as obsolete.
   * _Core_: Impromptu.Invoke(target,...) allows for dynamic invocation of delegates and dynamic objects.
-  * _Core_: !InvokeGetChained, !InvokeSetChained - Allows calling via property chain.
-  * _Core_: !InvokeSetAll - Allows calling several properties in one method.
-  * _Core_: Impromptu.!GetMemberNames() gets dynamic members and public properties.
-  * _Core_: Interface result coercion of !ImpromptuGet & !ImpromptuDictionary fall back to !TypeConverter if need be (including builtin silverlight converters). 
+  * _Core_: `InvokeGetChained`, `InvokeSetChained` - Allows calling via property chain.
+  * _Core_: `InvokeSetAll` - Allows calling several properties in one method.
+  * _Core_: `Impromptu.GetMemberNames()` gets dynamic members and public properties.
+  * _Core_: Interface result coercion of `ImpromptuGet` & `ImpromptuDictionary` fall back to `TypeConverter` if need be (including builtin silverlight converters). 
   * _Core_: Proxy indexers now work with VB.NET
   * _Core_: Fixed issues with possible interface collisions.
-  * _Core_: !PropertyNotifyChanged more efficient 
-  * _Core_: !ImpromptuFactory can now create via method call with constructor args.
+  * _Core_: `PropertyNotifyChanged` more efficient 
+  * _Core_: `ImpromptuFactory` can now create via method call with constructor args.
   * _MVVM_: new experimental window factory
 
 # Core 5.1.1 / MVVM 3.1.1#
