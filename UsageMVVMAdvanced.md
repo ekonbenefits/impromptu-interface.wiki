@@ -1,4 +1,3 @@
-
 ## Marking Dependencies ##
  
 In an `ImpromptuViewModel`, if you have a getter property that is based on a dynamic property, in the constructor you can link it so that change notifications propagate for it.
@@ -51,11 +50,11 @@ public class MyViewModel:ImpromptuViewModel{
       public void AdjustDynamicColumns(DataGrid sender, DataGridAutoGeneratingColumnEventArgs args)
       {
             Console.WriteLine("test");
-            if ("Title" ##  args.Column.Header as String)
+            if ("Title" == args.Column.Header as String)
             {
                 args.Cancel = true;
             } 
-            if ("Something" ## args.Column.Header as String)
+            if ("Something" == args.Column.Header as String)
             {
                 args.Cancel = true;
             }
