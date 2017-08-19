@@ -1,10 +1,10 @@
 
 
-#Alternative Forms of `ActLike`#
+# Alternative Forms of `ActLike` #
 
 In additional to `TInterface Impromptu.ActLike<TInterface>(this object target, params Type[] otherInterfaces)` there are a few variations.
 
-###`dynamic DynamicActLike(object originalDynamic, params Type[] otherInterfaces)`###
+### `dynamic DynamicActLike(object originalDynamic, params Type[] otherInterfaces)` ###
 Dynamic act like doesn't offer the primary interface as generic parameter so you can use it in a completely late bound way.
 
 
@@ -12,16 +12,16 @@ Dynamic act like doesn't offer the primary interface as generic parameter so you
 
 Convenience Method for wrapping an entire list of objects with an Interface.
 
-###`dynamic ActLikeProperties(this object originalDynamic, IDictionary<string, Type>propertySpec)`###
+### `dynamic ActLikeProperties(this object originalDynamic, IDictionary<string, Type>propertySpec)` ###
 
 This method is used for compatibility sake only, it allows you to make dynamic objects consumable to API's that are expecting to access properties based on reflection.
 
 
-#Sending Argument Names#
+# Sending Argument Names #
 
 If your target is a `DynamicObject` and you want to define a static interface f#or it, and this dynamic object you have designed has an implementation to take argument names into account, then you can make sure the interface sends it's argument names with a `[UseNamedArgument]` attribute.
 
-###Example###
+### Example ###
 
 ```
      public interface IBuilder{
@@ -46,22 +46,4 @@ If your target is a `DynamicObject` and you want to define a static interface f#
     {
                 string NameLevel2 {get;}
     }
-```
-...
-
-```
-           //A Builder by default uses the argument names to generate properties on prototype object
-           //It's prototype object also wraps inner properties with ActLike interfaces when they don't already implement them
-           var New = Builder.New().ActLike<IBuilder>();
-
-            var tNest = New.Nester(
-                NameLevel1 :"Lvl1",
-                Nested : New.Nester2(
-                            NameLevel2 : "Lvl2"
-                        )
-            );
-
-            Assert.AreEqual("Lvl1", tNest.NameLevel1);
-            Assert.AreEqual("Lvl2", tNest.Nested.NameLevel2);
-
 ```
